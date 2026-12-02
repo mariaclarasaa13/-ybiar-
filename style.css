@@ -1,0 +1,31 @@
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#152c20;color:#f8f1dc;font-family:Arial,sans-serif}#game{position:fixed;inset:0}canvas{display:block}
+#hud{position:fixed;inset:0;pointer-events:none;padding:16px;display:flex;flex-direction:column;justify-content:space-between}.row{display:flex;justify-content:space-between;gap:10px}.panel{background:#10291fe8;border:1px solid #d9c27c88;border-radius:13px;padding:10px 14px;box-shadow:0 4px 16px #0005;font-size:12px;line-height:1.6}.brand b{font: bold 25px Georgia;letter-spacing:3px;color:#f0d58e}.brand small{display:block;letter-spacing:1px}.stats{min-width:190px}.stats b,.mission b{color:#f0d58e}.meter{height:7px;background:#425a47;border-radius:8px;overflow:hidden;margin:3px 0}.meter i{display:block;height:100%;background:#d8b95d;width:100%}.bottom{align-items:end}.mission{max-width:320px}.controls{max-width:300px}
+#toast{position:absolute;top:18%;left:50%;transform:translate(-50%,-8px);opacity:0;transition:.2s;background:#10291fef;border:1px solid #e5c875;border-radius:12px;padding:12px 18px;text-align:center;font-size:13px}#toast.show{opacity:1;transform:translate(-50%,0)}
+#start{position:fixed;inset:0;display:grid;place-items:center;padding:18px;background:linear-gradient(120deg,#0e281eee,#214d35dd)}.card{max-width:680px;width:100%;background:#f3efdf;color:#203a2b;border:4px solid #d9c17e;border-radius:24px;padding:clamp(22px,4vw,42px);text-align:center}.card h1{font: bold clamp(36px,7vw,60px) Georgia;letter-spacing:5px;color:#27543b;margin:4px}.eyebrow{font-size:11px;letter-spacing:2px;color:#896b37}.card p{line-height:1.55}.choices{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:18px}.choices button,#play{border:2px solid #809b73;border-radius:12px;padding:12px 18px;background:#e5eddd;color:#244532;font-weight:bold;cursor:pointer}.choices .active{background:#28553b;color:white}#play{background:#b77d37;color:white;border:0;padding:14px 30px}.version{font-size:11px;color:#617365}#prompt{position:absolute;bottom:16%;left:50%;transform:translateX(-50%);background:#10291fee;border:1px solid #e4c878;border-radius:10px;padding:10px 14px;display:none;font-size:13px}
+@media(max-width:600px){#hud{padding:8px}.panel{padding:7px 9px}.brand b{font-size:20px}.stats{min-width:145px}.mission,.controls{font-size:10px;max-width:48%}}
+
+#start{background:radial-gradient(ellipse at 50% 20%,#426d48dd 0%,#183b2ddd 55%,#0b2119f2 100%);overflow:auto}
+.menu-wrap{width:min(900px,96vw);max-height:94vh;overflow:auto;padding:clamp(18px,3vw,34px);border:1px solid #d9c17e88;border-radius:28px;background:linear-gradient(145deg,#f4f0df 0%,#e9e2ca 100%);color:#203a2b;box-shadow:0 24px 80px #0008;position:relative}
+.menu-top,.menu-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:1.5px;color:#71806a}
+.menu-hero{text-align:center;padding:18px 5% 10px;position:relative}
+.sigil{font-size:30px;color:#b8893e;text-shadow:0 2px 10px #b8893e55}
+.menu-hero h1{font: bold clamp(52px,9vw,82px) Georgia;letter-spacing:10px;color:#24543a;margin:0;text-shadow:0 3px #c7b47c}
+.tagline{letter-spacing:5px;font-size:12px;font-weight:bold;color:#a06d32;margin-top:2px}
+.story{max-width:660px;margin:18px auto 8px;line-height:1.65;font-size:15px}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.menu-box{background:#fffdf4;border:1px solid #d7cba6;border-radius:16px;padding:16px}
+.menu-box h2{font-size:12px;letter-spacing:1.3px;color:#8b6a35;margin:0 0 8px}
+.menu-box p{font-size:13px;line-height:1.55;margin:5px 0 12px}
+.mission-chips{display:flex;gap:6px;flex-wrap:wrap}.mission-chips span{background:#e5eddd;border-radius:20px;padding:6px 9px;font-size:10px;font-weight:bold;color:#31563d}
+.menu-box .choices{margin:8px 0 0;display:grid;grid-template-columns:1fr 1fr}
+.menu-box .choices button{padding:10px 8px;display:flex;flex-direction:column;gap:4px}
+.menu-box .choices small{font-size:10px;font-weight:normal}
+.howto{font-size:11px;line-height:1.7;letter-spacing:0}
+#play{font-size:13px;letter-spacing:.5px;border-radius:30px;padding:15px 24px;box-shadow:0 5px 0 #82572d;transition:transform .15s}
+#play:hover{transform:translateY(-2px)}
+.version{text-align:center;margin-top:18px}
+#combatButtons{position:absolute;right:18px;bottom:105px;display:flex;gap:9px;pointer-events:auto}
+#combatButtons button{border:2px solid #e5ca7b;background:#173b2beF;color:#fff4d5;border-radius:50%;width:66px;height:66px;font-weight:bold;font-size:12px;box-shadow:0 4px 14px #0008;touch-action:manipulation;cursor:pointer}
+#combatButtons button:active{transform:scale(.92);background:#a66e31}
+#combatButtons button span{display:block;font-size:19px}
+@media(max-width:650px){.menu-grid{grid-template-columns:1fr}.menu-wrap{max-height:98vh;padding:16px}.story{font-size:13px}.menu-top{font-size:8px}#combatButtons{right:10px;bottom:92px;gap:6px}#combatButtons button{width:56px;height:56px;font-size:10px}.controls{max-width:45%}}
